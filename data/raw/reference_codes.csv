@@ -1,0 +1,12 @@
+indicator_code,indicator_name,category,description
+ACC_OWNERSHIP,Account Ownership (% age 15+),access,Percentage of population aged 15+ with an account at a financial institution or mobile money provider
+ACC_OWNERSHIP_MALE,Account Ownership Male (% age 15+),access,Male account ownership percentage
+ACC_OWNERSHIP_FEMALE,Account Ownership Female (% age 15+),access,Female account ownership percentage
+ACC_MM_ACCOUNT,Mobile Money Account (% age 15+),access,Percentage of population aged 15+ with a mobile money account
+USG_DIGITAL_PAYMENT,Digital Payment Usage (% age 15+),usage,Percentage of population aged 15+ who made or received a digital payment
+USG_P2P_VOLUME,P2P Transfer Volume,usage,Volume of person-to-person digital transfers
+SUP_4G_COVERAGE,4G Population Coverage (%),supply,Percentage of population covered by 4G network
+SUP_AGENT_DENSITY,Agent Network Density,supply,Number of mobile money agents per 100000 adults
+POL_FAYDA_ID,Fayda Digital ID Registrations,policy,Number of individuals registered under Fayda national digital ID
+POL_EKYC_MANDATE,e-KYC Mandate Status,policy,Status of electronic Know Your Customer mandate
+INF_QR_INTEROP,QR Interoperability Status,infrastructure,Status of national interoperable QR payment system
